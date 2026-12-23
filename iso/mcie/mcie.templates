@@ -1,0 +1,18 @@
+Template: mcie/welcome
+Type: note
+Description: Bienvenue dans MCIE Supervision
+ Ce support installe Debian 13 puis, au premier démarrage, le portail
+ MCIE Supervision.
+ .
+ Surveillance par ping, ports, sites web, SNMP et agents,
+ avec alertes, graphiques et cartes du réseau.
+ .
+ Configuration matérielle :
+  - Processeur 64 bits, 1 cœur minimum (2 conseillés)
+  - Mémoire : 1 Go minimum, 2 Go conseillés
+  - Disque : 10 Go minimum, 40 Go conseillés (pièces jointes, sauvegardes)
+  - Une adresse IP fixe, demandée pendant l'installation
+  - Une connexion Internet (paquets Debian)
+ .
+ Cette machine : ${RAMHAVE} Go de RAM, ${CPUS} cœur(s).
+ ${VERDICT}

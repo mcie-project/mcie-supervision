@@ -1,0 +1,43 @@
+{
+ "nom": "MCIE Supervision",
+ "prefixe": "mcie-supervision-",
+ "slug": "mcie-supervision",
+ "licence": "MIT",
+ "couverture": "accueil.png",
+ "manuels": [
+  {
+   "cle": "manuel-1-installation-iso",
+   "titre": "Manuel 1 — Installer et mettre en service",
+   "sous": "ISO ou zip, premier démarrage, liste de contrôle",
+   "guides": [
+    1,
+    8
+   ],
+   "annexes": [
+    "annexe-installation-mise-a-jour"
+   ],
+   "image": "artwork/splash-1024x768.png"
+  },
+  {
+   "cle": "manuel-2-mcie-supervision",
+   "titre": "Manuel 2 — MCIE Supervision",
+   "sous": "Utiliser, administrer et exploiter MCIE Supervision",
+   "guides": [
+    2,
+    3,
+    4,
+    5,
+    7
+   ]
+  },
+  {
+   "cle": "manuel-3-creation-iso",
+   "titre": "Manuel 3 — Créer l'ISO",
+   "sous": "Pour le mainteneur : fabriquer, tester et publier l'ISO",
+   "guides": [
+    6
+   ],
+   "image": "artwork/splash-1024x768.png"
+  }
+ ]
+}

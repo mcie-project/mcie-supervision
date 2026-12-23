@@ -1,0 +1,8 @@
+# Installation sans questions de l'ISO MCIE Supervision
+# Copiez ce fichier en iso/reponses.cfg AVANT de construire l'ISO : le premier démarrage installe alors
+# MCIE Supervision sans rien demander (le clavier et le réseau viennent de l'installeur Debian).
+# Le fichier est effacé du serveur juste après l'installation. Ne le publiez jamais (il est dans .gitignore).
+
+ORGANISATION="Martins & Cie"
+MOT_DE_PASSE="à-remplacer-12-caractères-minimum"   # compte « admin » du portail
+DONNEES_EXEMPLE="non"                               # « oui » : données fictives pour découvrir ou former
